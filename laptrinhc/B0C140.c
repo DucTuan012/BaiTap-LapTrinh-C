@@ -62,7 +62,7 @@ void addEntry(Scoreboard *sb, const char *name, int score) {
         i--;
     }
 
-    /* Gan ban ghi moi vao vi tri thich hop */
+    /* Gan ban ghi moi vao vi tri thich hop */  
     strncpy(sb->entries[i].name, name, sizeof(sb->entries[i].name) - 1);
     sb->entries[i].name[sizeof(sb->entries[i].name) - 1] = '\0';
     sb->entries[i].score = score;
@@ -93,7 +93,7 @@ void testSample() {
         {"Mike", 1105},
         {"Rob",  750},
         {"Paul", 720},
-        {"Anna", 660},
+        {"Anna", 760},
         {"Rose", 590},
         {"Jack", 510}
     };
